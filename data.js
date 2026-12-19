@@ -18,15 +18,32 @@ window.TYPES = {
   gulet: 'Gulet'
 };
 
+window.STYLES = {
+  klasik: { ad: 'Klasik ahşap', agac: 'maun', agac2: 'tik', doseme: 'tik döşeme', kumas: 'krem keten ve lacivert deri', metal: 'cilalı pirinç', renk: 'bal rengi ve lacivert', isik: 'sıcak beyaz, kısılabilir LED',
+    rooms: { salon: ['sal3', 'sal4'], mutfak: ['muf1', 'muf2'], kosk: ['kos1', 'pus1'], ana: ['kab4', 'kab1'], misafir: ['kab5', 'kab4'], banyo: ['ban1', 'ban6'], guverte: ['tik1', 'tik6', 'kok1'] } },
+  modern: { ad: 'Modern, açık tonlu', agac: 'beyaz meşe', agac2: 'ceviz', doseme: 'açık meşe parke', kumas: 'bouclé ve gri nubuk', metal: 'fırçalı paslanmaz çelik', renk: 'krem ve gri', isik: 'gizli şerit LED',
+    rooms: { salon: ['sal1', 'sal2'], mutfak: ['muf3', 'muf4'], kosk: ['kos1', 'pus3'], ana: ['kab2', 'kab3'], misafir: ['kab5', 'kab1'], banyo: ['ban3', 'ban4', 'ban5'], guverte: ['gun1', 'tik2', 'kok1'] } },
+  sicak: { ad: 'Sıcak, çağdaş', agac: 'ceviz', agac2: 'tik', doseme: 'koyu meşe parke', kumas: 'bej keten ve konyak rengi deri', metal: 'mat bronz', renk: 'ceviz ve kum', isik: 'sıcak beyaz spot ve LED',
+    rooms: { salon: ['sal2', 'sal4'], mutfak: ['muf2', 'muf3'], kosk: ['kos1', 'pus2'], ana: ['kab1', 'kab4'], misafir: ['kab3', 'kab2'], banyo: ['ban2', 'ban1'], guverte: ['tik4', 'tik5', 'gun1'] } }
+};
+
 window.SALES = [
-  { id: 'poyraz', name: 'Poyraz', type: 'motor', loa: 24.0, beam: 6.1, draft: 1.7, year: 2021, cabins: 4, guests: 8, price: 2480000, place: 'Göcek', tag: 'Yeni ilan', note: 'Flybridge, jeneratör ve stabilizatör sistemi yenilenmiş.' },
-  { id: 'yildiz', name: 'Yıldız', type: 'motor', loa: 32.0, beam: 7.4, draft: 2.1, year: 2020, cabins: 5, guests: 10, price: 5900000, place: 'Bodrum', tag: '', note: 'Üç kişilik mürettebat kabini, geniş arka güverte.' },
-  { id: 'deniz-kizi', name: 'Deniz Kızı', type: 'motor', loa: 18.0, beam: 5.0, draft: 1.4, year: 2015, cabins: 3, guests: 6, price: 720000, place: 'Fethiye', tag: 'Fiyat düştü', note: '2024 refit: boya, elektronik ve klima yenilendi.' },
-  { id: 'mavi-yolcu', name: 'Mavi Yolcu', type: 'gulet', loa: 28.0, beam: 7.0, draft: 2.3, year: 2016, cabins: 5, guests: 10, price: 1350000, place: 'Göcek', tag: '', note: 'Ahşap tekne, mavi yolculuk için donatılmış.' },
-  { id: 'akdeniz-ruzgari', name: 'Akdeniz Rüzgârı', type: 'gulet', loa: 22.0, beam: 6.0, draft: 2.0, year: 2012, cabins: 4, guests: 8, price: 690000, place: 'Marmaris', tag: '', note: 'Yelken takımı 2023’te yenilendi.' },
-  { id: 'lodos', name: 'Lodos', type: 'sail', loa: 15.2, beam: 4.4, draft: 2.2, year: 2018, cabins: 3, guests: 6, price: 285000, place: 'Göcek', tag: '', note: 'Seri yarış yelkenleri ve karbon direk.' },
-  { id: 'gokce', name: 'Gökçe', type: 'sail', loa: 12.0, beam: 3.8, draft: 1.9, year: 2010, cabins: 2, guests: 5, price: 98000, place: 'Fethiye', tag: 'Fiyat düştü', note: 'İlk tekne için uygun, bakımı düzenli yapılmış.' },
-  { id: 'kuzey-isigi', name: 'Kuzey Işığı', type: 'cat', loa: 14.0, beam: 7.6, draft: 1.2, year: 2022, cabins: 4, guests: 8, price: 640000, place: 'Göcek', tag: 'Yeni ilan', note: 'Güneş panelleri ve lityum akü paketi var.' }
+  { id: 'poyraz', name: 'Poyraz', type: 'motor', style: 'modern', loa: 24.0, beam: 6.1, draft: 1.7, year: 2021, cabins: 4, guests: 8, price: 2480000, place: 'Göcek', tag: 'Yeni ilan', note: 'Flybridge, jeneratör ve stabilizatör sistemi yenilenmiş.',
+    ext: ['mo1', 'mo3', 'mo10', 'mo9'], dnote: 'Salonu cephe camlarıyla arka güverteye açtık; yemek masası kapalı mekândan açık havaya kesintisiz uzanıyor.' },
+  { id: 'yildiz', name: 'Yıldız', type: 'motor', style: 'sicak', loa: 32.0, beam: 7.4, draft: 2.1, year: 2020, cabins: 5, guests: 10, price: 5900000, place: 'Bodrum', tag: '', note: 'Üç kişilik mürettebat kabini, geniş arka güverte.',
+    ext: ['mo6', 'mo8', 'mo7', 'mo5'], dnote: 'Ana kabin, geminin tüm genişliğini kullanan tek bir hacim; yatak başı panelinde ceviz ve bronz birlikte kullanıldı.' },
+  { id: 'deniz-kizi', name: 'Deniz Kızı', type: 'motor', style: 'klasik', loa: 18.0, beam: 5.0, draft: 1.4, year: 2015, cabins: 3, guests: 6, price: 720000, place: 'Fethiye', tag: 'Fiyat düştü', note: '2024 refit: boya, elektronik ve klima yenilendi.',
+    ext: ['mo2', 'mo4', 'mo9', 'mo10'], dnote: '2024 refit’inde iç mekân yeniden kaplandı; maun yüzeyler korunup döşemeler ve aydınlatma yenilendi.' },
+  { id: 'mavi-yolcu', name: 'Mavi Yolcu', type: 'gulet', style: 'klasik', loa: 28.0, beam: 7.0, draft: 2.3, year: 2016, cabins: 5, guests: 10, price: 1350000, place: 'Göcek', tag: '', note: 'Ahşap tekne, mavi yolculuk için donatılmış.',
+    ext: ['gu1', 'sa1', 'gu3', 'gu5'], dnote: 'Mavi yolculuk için tasarlandı: gündüz güvertede, gece kabinlerde geçen bir düzen. Salon, dışarıdaki yemek masasına yardımcı olur.' },
+  { id: 'akdeniz-ruzgari', name: 'Akdeniz Rüzgârı', type: 'gulet', style: 'sicak', loa: 22.0, beam: 6.0, draft: 2.0, year: 2012, cabins: 4, guests: 8, price: 690000, place: 'Marmaris', tag: '', note: 'Yelken takımı 2023’te yenilendi.',
+    ext: ['gu2', 'gu3', 'gu4', 'tik7'], dnote: 'Geleneksel gulet hatlarını koruyan bir yerleşim; kabinler iki sıra halinde, ortak banyolar kıç tarafta.' },
+  { id: 'lodos', name: 'Lodos', type: 'sail', style: 'modern', loa: 15.2, beam: 4.4, draft: 2.2, year: 2018, cabins: 3, guests: 6, price: 285000, place: 'Göcek', tag: '', note: 'Seri yarış yelkenleri ve karbon direk.',
+    ext: ['sa2', 'sa3', 'kok1', 'tik3'], dnote: 'Seyirde de kullanılabilecek, yelpazesiz ve sabitlenmiş mobilyalı iç mekân. Kokpit geniş tutuldu, ip düzeni dümenciye göre kuruldu.' },
+  { id: 'gokce', name: 'Gökçe', type: 'sail', style: 'klasik', loa: 12.0, beam: 3.8, draft: 1.9, year: 2010, cabins: 2, guests: 5, price: 98000, place: 'Fethiye', tag: 'Fiyat düştü', note: 'İlk tekne için uygun, bakımı düzenli yapılmış.',
+    ext: ['sa4', 'sa2', 'tik8', 'tik1'], dnote: 'Küçük ama düzenli bir iç mekân: her santimetre depolama olarak kullanıldı, ahşap yüzeyler orijinal halinde korunuyor.' },
+  { id: 'kuzey-isigi', name: 'Kuzey Işığı', type: 'cat', style: 'modern', loa: 14.0, beam: 7.6, draft: 1.2, year: 2022, cabins: 4, guests: 8, price: 640000, place: 'Göcek', tag: 'Yeni ilan', note: 'Güneş panelleri ve lityum akü paketi var.',
+    ext: ['ka1', 'ka2', 'ka3', 'ka5'], dnote: 'Her kabin kendi gövdesinde, salon ortada: katamaranın geniş genişliğini hem mahremiyet hem de ortak alan için kullandık.' }
 ];
 
 window.CHARTER = [
@@ -38,10 +55,10 @@ window.CHARTER = [
 ];
 
 window.DESTS = [
-  { name: 'Göcek', text: 'Korunaklı koylar ve On İki Ada. Dalaman Havalimanı’ndan marinaya yaklaşık 25 dakika.' },
-  { name: 'Fethiye', text: 'Ölüdeniz, Kelebekler Vadisi ve Fethiye Körfezi’nin adaları.' },
-  { name: 'Marmaris', text: 'Bozburun ve Datça yarımadasına açılan geniş rota.' },
-  { name: 'Bodrum', text: 'Gökova Körfezi ve Yunan adalarına yakın çıkış noktası.' }
+  { name: 'Göcek', photo: 'dgo1', text: 'Korunaklı koylar ve On İki Ada. Dalaman Havalimanı’ndan marinaya yaklaşık 25 dakika.' },
+  { name: 'Fethiye', photo: 'gu5', text: 'Ölüdeniz, Kelebekler Vadisi ve Fethiye Körfezi’nin adaları.' },
+  { name: 'Marmaris', photo: 'dma1', text: 'Bozburun ve Datça yarımadasına açılan geniş rota.' },
+  { name: 'Bodrum', photo: 'dbo3', text: 'Gökova Körfezi ve Yunan adalarına yakın çıkış noktası.' }
 ];
 
 window.PART_CATS = [

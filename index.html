@@ -9,6 +9,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -16,11 +17,12 @@
 <div id="site-header"></div>
 <main id="main">
 
-<section class="hero dark"><div class="wrap">
+<section class="hero-photo"><div class="hero-bg" id="hero-photo"></div>
+<div class="wrap hero-in">
+<div id="hero-logo"></div>
 <h1>Çizimden denize, yatınızın her aşaması tek masada</h1>
 <p class="lead">Yankı Yacht Design; yat tasarımı ve mühendisliğini, alım satımı, kiralamayı ve yedek parça temini hizmetini Göcek Marina’dan yürütür.</p>
-<div class="actions"><a class="btn sand" href="satilik.html">Satılık yatlara bak</a><a class="btn ghost" href="kiralama.html">Yat kirala</a></div>
-<div id="hero-art"></div>
+<div class="actions"><a class="btn sand" href="satilik.html">Satılık yatlara bak</a><a class="btn ghost" href="tasarim.html">Tasarım çalışmaları</a></div>
 </div>
 <div class="wrap"><div class="facts">
 <div><b>Göcek Marina, Fethiye</b>Yat Limanı Cad. No:14</div>
@@ -29,24 +31,50 @@
 </div></div>
 </section>
 
+<section class="section"><div class="wrap two-col center">
+<div>
+<h2>Yatı çizen kişinin gözüyle satış ve kiralama</h2>
+<p style="margin-top:1.2rem">Yankı Yacht Design bir yat tasarım ofisi olarak kuruldu. Bir yatı çizen kişi, yatın neden iyi seyrettiğini, nerede yıprandığını ve iç mekânda neyin değiştirilebileceğini bilir. Alım satım ve kiralamada da bu bilgiyi müşterimiz için kullanırız.</p>
+<p>Her ilan sayfasında yatın dış görünümünü, kabinlerini, salonunu ve banyolarını tek tek inceleyebilir; bölümleri güverte planı üzerinden gezebilirsiniz.</p>
+<p><a class="btn" href="satilik.html">Satılık yatları incele</a></p>
+</div>
+<div class="figure ph" id="intro-photo"></div>
+</div></section>
+
+<section class="section alt"><div class="wrap">
+<div class="section-head"><div><h2>Öne çıkan ilanlar</h2><p class="muted">Her ilanda iç mekân turu ve güverte planı var.</p></div><a class="link-more" href="satilik.html">Tüm satılık yatlar</a></div>
+<ul class="fleet-grid" id="featured"></ul>
+</div></section>
+
+<section class="section dark"><div class="wrap">
+<div class="section-head"><div><h2>İç mekân tasarımı</h2><p class="muted">Salon, kabin ve banyolarda kullandığımız malzeme ve ışık anlayışından örnekler.</p></div><a class="link-more" href="tasarim.html">Tüm tasarım çalışmaları</a></div>
+<ul class="mosaic" id="mosaic"></ul>
+</div></section>
+
 <section class="section"><div class="wrap">
+<div class="section-head"><div><h2>Detaylarda işçilik</h2><p class="muted">Pirinç, tik ve paslanmaz donanım: yatın günlük olarak dokunduğunuz kısımları.</p></div></div>
+<ul class="craft" id="craft"></ul>
+</div></section>
+
+<section class="section alt"><div class="wrap">
 <div class="section-head"><h2>Hizmetlerimiz</h2><a class="link-more" href="hizmetler.html">Tüm hizmetler</a></div>
 <ul class="index-list" id="services-index"></ul>
 </div></section>
 
-<section class="section alt"><div class="wrap">
-<div class="section-head"><div><h2>Öne çıkan ilanlar</h2><p class="muted">Boy, fiyat ve tipe göre süzmek için tüm ilanlara geçin.</p></div><a class="link-more" href="satilik.html">Tüm satılık yatlar</a></div>
-<ul class="ledger" id="featured"></ul>
+<section class="section dark"><div class="wrap">
+<div class="section-head"><div><h2>Tasarım süreci</h2><p class="muted">Her yat, gövde formunu tarif eden bir hat planıyla başlar.</p></div></div>
+<div id="hero-art"></div>
+<ol class="steps" id="steps" style="margin-top:2rem"></ol>
 </div></section>
 
 <section class="section"><div class="wrap">
 <div class="section-head"><div><h2>Seyir bölgeleri</h2><p class="muted">Kiralama yatlarımız bu dört limandan yola çıkar.</p></div><a class="link-more" href="kiralama.html">Kiralama filosu</a></div>
-<div class="dests" id="dests"></div>
+<ul class="dests" id="dests"></ul>
 </div></section>
 
 <section class="section alt"><div class="wrap">
 <div class="section-head"><div><h2>Yat malzemesi</h2><p class="muted">Kategoriyi seçin, ürünleri teklif listenize ekleyin.</p></div><a class="link-more" href="malzeme.html">Tüm ürünler</a></div>
-<ul class="cat-index" id="part-cats" style="list-style:none;display:flex;flex-wrap:wrap;gap:.6rem;padding:0;margin:0"></ul>
+<ul class="cat-index" id="part-cats"></ul>
 </div></section>
 <section class="cta-band dark"><div class="wrap">
 <h2>Yatınız için ilk görüşmeyi birlikte planlayalım</h2>
@@ -54,6 +82,8 @@
 </div></section>
 </main>
 <div id="site-footer"></div>
+<script src="logo.js"></script>
+<script src="photos.js"></script>
 <script src="data.js"></script>
 <script src="art.js"></script>
 <script src="site.js"></script>
