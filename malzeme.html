@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yat malzemesi ve yedek parça | Yankı Yacht Design</title>
+<meta name="description" content="Motor, elektrik, seyir ve güverte donanımı. Ürünleri teklif listesine ekleyin.">
+<meta name="theme-color" content="#0f1f38">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="parts">
+<div id="site-header"></div>
+<main id="main">
+
+<section class="page-head"><div class="wrap">
+<h1>Yat malzemesi ve yedek parça</h1>
+<p>Ürünleri teklif listesine ekleyin, tek mesajla fiyat isteyin. Listede olmayan parçayı sizin için temin ederiz.</p>
+</div></section>
+<section class="section"><div class="wrap parts-layout">
+<div>
+<label class="field" style="max-width:22rem">Ürün adı veya kod ara<input id="search" type="search" placeholder="Örnek: filtre, MT-1042"></label>
+<ul class="cat-index" id="cats" aria-label="Kategoriler"></ul>
+<table class="parts"><thead><tr><th>Kod</th><th>Ürün</th><th>Kategori</th><th>Stok</th><th><span class="sr">Ekle</span></th></tr></thead><tbody id="parts-body"></tbody></table>
+</div>
+<aside class="panel quote" aria-labelledby="qh">
+<h3 id="qh">Teklif listeniz</h3>
+<ul id="quote-list" aria-live="polite"></ul>
+<button class="btn" id="quote-send" type="button" style="width:100%" disabled>Listeyle teklif iste</button>
+<p class="note-box">Düğme e-posta uygulamanızı hazır bir mesajla açar. Fiyatlar teklifte bildirilir.</p>
+</aside>
+</div></section>
+</main>
+<div id="site-footer"></div>
+<script src="data.js"></script>
+<script src="art.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

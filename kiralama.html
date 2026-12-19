@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yat kiralama | Yankı Yacht Design</title>
+<meta name="description" content="Göcek, Fethiye, Marmaris ve Bodrum çıkışlı mürettebatlı yat kiralama. Gulet, motor yat, yelkenli ve katamaran.">
+<meta name="theme-color" content="#0f1f38">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="charter">
+<div id="site-header"></div>
+<main id="main">
+
+<section class="page-head"><div class="wrap">
+<h1>Yat kiralama</h1>
+<p>Mürettebatlı haftalık kiralama. Rota, tarih ve kişi sayınıza göre teklif hazırlıyoruz.</p>
+</div></section>
+<section class="section"><div class="wrap">
+<div class="section-head"><h2>Filo</h2></div>
+<ul class="ledger" id="fleet" style="border-top:1px solid var(--navy)"></ul>
+<p class="note-box">Fiyatlar kurgusal örnek rakamlardır ve haftalıktır. Yakıt, liman ücretleri ve yiyecek içecek ayrıca hesaplanır.</p>
+</div></section>
+<section class="section alt"><div class="wrap">
+<div class="section-head"><div><h2>Kalkış limanları</h2><p class="muted">Mayıs’tan Kasım’a kadar deniz suyu sıcaklığı genelde 20 °C’nin üzerindedir.</p></div></div>
+<div class="dests" id="dests"></div>
+</div></section>
+<section class="section" id="teklif"><div class="wrap two-col">
+<div><h2>Kiralama teklifi isteyin</h2><p class="muted" style="margin-top:.8rem">Formu doldurup gönderdiğinizde e-posta uygulamanız hazır bir mesajla açılır. Mesajı gönderdiğinizde bir iş günü içinde dönüş yaparız.</p></div>
+<form class="panel" id="charter-form">
+<div class="form-grid">
+<label class="field full">Yat<select name="yacht" id="c-yacht"></select></label>
+<label class="field">Bölge<select name="region"><option>Göcek</option><option>Fethiye</option><option>Marmaris</option><option>Bodrum</option></select></label>
+<label class="field">Başlangıç tarihi<input type="date" name="start"></label>
+<label class="field">Süre (gece)<input type="number" name="nights" min="1" max="28" value="7"></label>
+<label class="field">Kişi sayısı<input type="number" name="guests" min="1" max="20" value="6"></label>
+<label class="field">Ad soyad<input name="name" autocomplete="name" required></label>
+<label class="field">E-posta<input type="email" name="email" autocomplete="email" required></label>
+<label class="field full">Not<textarea name="note" style="min-height:5rem"></textarea></label>
+<div class="full"><button class="btn" type="submit">Teklif iste</button></div>
+</div></form>
+</div></section>
+</main>
+<div id="site-footer"></div>
+<script src="data.js"></script>
+<script src="art.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
