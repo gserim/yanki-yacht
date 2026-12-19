@@ -133,7 +133,7 @@
       var p = PLAN[r.id];
       out += '<text class="pl' + (r.id === active ? ' on' : '') + '" x="' + (PL.x0 + p.label[0] * PL.w).toFixed(1) + '" y="' + (PL.y0 + p.label[1] * PL.h + 4).toFixed(1) + '" text-anchor="middle">' + esc({ misafir: 'Kabinler', kosk: y.type === 'sail' ? 'Seyir' : 'Köşk', guverte: y.type === 'sail' ? 'Kokpit' : 'Güverte', ana: 'Ana kabin' }[r.id] || r.ad) + '</text>';
     });
-    out += '<text class="bow" x="804" y="118" text-anchor="middle">Pruva</text><text class="bow" x="20" y="118" text-anchor="middle">Kıç</text></svg>';
+    out += '<text class="bow" x="788" y="120" text-anchor="start">Pruva</text><text class="bow" x="20" y="118" text-anchor="middle">Kıç</text></svg>';
     return out;
   }
 
